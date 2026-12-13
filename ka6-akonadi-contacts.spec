@@ -2,7 +2,7 @@
 # Conditional build:
 %bcond_with	tests		# test suite
 
-%define		kdeappsver	26.08.3
+%define		kdeappsver	26.12.0
 # packages version, not cmake config version (which is 6.2.2)
 %define		ka_ver		%{version}
 %define		kf_ver		6.29.0
@@ -11,12 +11,12 @@
 Summary:	Akonadi Contacts
 Summary(pl.UTF-8):	Komponent kontaktów dla Akonadi
 Name:		ka6-%{kaname}
-Version:	26.08.3
+Version:	26.12.0
 Release:	1
 License:	GPL v2+/LGPL v2.1+
 Group:		X11/Libraries
 Source0:	https://download.kde.org/stable/release-service/%{kdeappsver}/src/%{kaname}-%{version}.tar.xz
-# Source0-md5:	ae74375509fd38b89d860cfe275f68da
+# Source0-md5:	c329276f98a1c84a1766e6ed1bbc6c9a
 URL:		https://kde.org/
 BuildRequires:	Qt6Core-devel >= %{qt_ver}
 BuildRequires:	Qt6Gui-devel >= %{qt_ver}
@@ -136,9 +136,9 @@ rm -rf $RPM_BUILD_ROOT
 %defattr(644,root,root,755)
 %doc README.md
 %{_libdir}/libKPim6AkonadiContactCore.so.*.*.*
-%ghost %{_libdir}/libKPim6AkonadiContactCore.so.6
+%ghost %{_libdir}/libKPim6AkonadiContactCore.so.6.9
 %{_libdir}/libKPim6AkonadiContactWidgets.so.*.*.*
-%ghost %{_libdir}/libKPim6AkonadiContactWidgets.so.6
+%ghost %{_libdir}/libKPim6AkonadiContactWidgets.so.6.9
 %{_libdir}/qt6/plugins/akonadi_serializer_addressee.so
 %{_libdir}/qt6/plugins/akonadi_serializer_contactgroup.so
 %{_datadir}/akonadi/plugins/serializer/akonadi_serializer_addressee.desktop
